@@ -1,7 +1,9 @@
 {
-	"name": "banrepco_mcp",
+	"name": "@iflow-mcp/banrepco_mcp",
 	"version": "1.1.0",
-	"private": false,
+	"bin": {
+		"banrepco_mcp": "./bin/banrepco_mcp.js"
+	},
 	"scripts": {
 		"deploy": "wrangler deploy",
 		"dev": "wrangler dev",
@@ -9,7 +11,8 @@
 		"lint:fix": "biome lint --fix",
 		"start": "wrangler dev",
 		"cf-typegen": "wrangler types",
-		"type-check": "tsc --noEmit"
+		"type-check": "tsc --noEmit",
+		"build": "tsc && chmod +x bin/banrepco_mcp.js"
 	},
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "1.18.1",
